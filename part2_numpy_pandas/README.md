@@ -22,3 +22,17 @@ Keep the CSV files inside the data folder.
 Run all cells in order.
 
 [Back to Project Overview](../README.md)
+## Engagement Score
+- Views: 30%
+- Likes: 40%
+- Comments: 30%
+
+Likes receive a higher weight to emphasize audience approval. Views represent reach and comments represent interaction.
+
+## Results
+- Original records: 46,230
+- Cleaned records: 46,000
+- Top 10% engagement records: 4,600
+- Records lost during category merge: 0
+## Data Cleaning
+The dataset was reduced from 46,230 to 46,000 records after cleaning.
